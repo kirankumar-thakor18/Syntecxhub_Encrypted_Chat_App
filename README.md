@@ -64,7 +64,7 @@ Syntecxhub_Encrypted_Chat_App/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/kirankumar-thakor18/Syntecxhub_Encrypted_Chat_App
+git clone https://github.com/kirankumar-thakor18/Syntecxhub_Encrypted_Chat_App.git
 ```
 
 ### 2. Open the Project Folder
