@@ -1,0 +1,8 @@
+2026-12-03 11:52:30,924 - INFO - Client connected: ('127.0.0.1', 61224)
+2026-12-03 11:52:51,129 - INFO - Client connected: ('127.0.0.1', 61240)
+2026-12-03 11:53:02,660 - INFO - Sent message: Hello from Client 1
+2026-12-03 11:53:02,660 - INFO - Encrypted packet received from ('127.0.0.1', 61224), Size: 110 bytes
+2026-12-03 11:53:02,673 - INFO - Received message: Hello from Client 1
+2026-12-03 11:53:12,153 - INFO - Sent message: Hello from Client 2
+2026-12-03 11:53:12,153 - INFO - Encrypted packet received from ('127.0.0.1', 61240), Size: 110 bytes
+2026-12-03 11:53:12,154 - INFO - Received message: Hello from Client 2
